@@ -1,2 +1,2 @@
 ## Описание занятий: 
-1. Занятие №1
+1. [Занятие №1](https://github.com/artemrusin/Lessons/wiki/Занятие-№1)
